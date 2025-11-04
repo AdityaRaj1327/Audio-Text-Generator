@@ -1,0 +1,8 @@
+<svg width="264" height="54" viewBox="0 0 264 54" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Max logo</title>
+  <g fill="#111111">
+    <path d="M0 54V0h24l17 27 17-27h24v54h-20V22L41 54h-2L20 22v32H0Z" />
+    <path fill-rule="evenodd" d="M110 54 128 0h26l18 54h-18.5l-4.4-14.5h-21.2L119.7 54H110Zm23.5-39.2-6 19.9h12.4l-6.4-19.9Z" />
+    <path d="m186 0 18.5 21.5L223 0h22l-26.5 25.5L245 54h-22l-18.5-21.5L186 54h-22l26.5-28.5L164 0h22Z" />
+  </g>
+</svg>
